@@ -1,0 +1,42 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+
+# Local machine configuration & paths
+local.properties
+
+# Android Studio / IDE files
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Agent local rules / scratch
+.agents/
+.antigravity/
+
+# Compiled binaries & signing secrets (never commit!)
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Logs & OS artifacts
+*.log
+hs_err_pid*.log
+.DS_Store
+Thumbs.db
